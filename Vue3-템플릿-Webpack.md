@@ -1,12 +1,13 @@
 
 #Vue3 템플릿 with Webpack
 # Versions
-[Default](https://github.com/ParkYoungWoong/vue3-webpack-template/tree/master)
-[+ESLint](https://github.com/ParkYoungWoong/vue3-webpack-template/tree/eslint)
-[+ESLint+Vuex](https://github.com/ParkYoungWoong/vue3-webpack-template/tree/vuex)
-[+ESLint+Vuex+VueRouter](https://github.com/ParkYoungWoong/vue3-webpack-template/tree/vue-router)
-[+ESLint+Vuex+VueRouter+Jest](https://github.com/ParkYoungWoong/vue3-webpack-template/tree/jest)
-[+ESLint+Vuex+VueRouter+Jest+Cypress](https://github.com/ParkYoungWoong/vue3-webpack-template/tree/cypress)
+* [Default](https://github.com/ParkYoungWoong/vue3-webpack-template/tree/master)
+* [+ESLint](https://github.com/ParkYoungWoong/vue3-webpack-template/tree/eslint)
+* [+ESLint+Vuex](https://github.com/ParkYoungWoong/vue3-webpack-template/tree/vuex)
+* [+ESLint+Vuex+VueRouter](https://github.com/ParkYoungWoong/vue3-webpack-template/tree/vue-router)
+* [+ESLint+Vuex+VueRouter+Jest](https://github.com/ParkYoungWoong/vue3-webpack-template/tree/jest)
+* [+ESLint+Vuex+VueRouter+Jest+Cypress](https://github.com/ParkYoungWoong/vue3-webpack-template/tree/cypress)
+
 #Installation
 ```
 # Default.
